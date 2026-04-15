@@ -52,19 +52,19 @@ Single switch topology:
 ## Screenshots
 
 ### Controller Logs
-![Controller](screenshots/controller_logs.png)
+![Controller](Screenshots/controller_logs.png)
 
 ### Ping Test
-![Ping](screenshots/ping.png)
+![Ping](Screenshots/ping.png)
 
 ### Pingall
-![Pingall](screenshots/pingall.png)
+![Pingall](Screenshots/pingall.png)
 
 ### Throughput (iperf)
-![Iperf](screenshots/iperf.png)
+![Iperf](Screenshots/iperf.png)
 
 ### Flow Table
-![Flows](screenshots/flows.png)
+![Flows](Screenshots/flows.png)
 
 ---
 
